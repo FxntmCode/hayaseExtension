@@ -1,0 +1,72 @@
+[
+  {
+    "name": "AniLibria",
+    "id": "com.miru.anilibria",
+    "version": "1.0.3",
+    "description": "Russian Anime Source (AniLibria)",
+    "type": "bangumi",
+    "accuracy": "high",
+    "ratio": 0,
+    "media": "video",
+    "languages": ["ru"],
+    "icon": "https://raw.githubusercontent.com/miru-project/repo/main/extensions/anime/anilibria/icon.png",
+    "update": "gh:miru-project/repo",
+    "code": "gh:miru-project/repo/extensions/anime/anilibria"
+  },
+  {
+    "name": "AnimeVost",
+    "id": "com.miru.animevost",
+    "version": "1.0.1",
+    "description": "Russian Anime Source (AnimeVost)",
+    "type": "bangumi",
+    "accuracy": "medium",
+    "ratio": 0,
+    "media": "video",
+    "languages": ["ru"],
+    "icon": "https://raw.githubusercontent.com/miru-project/repo/main/extensions/anime/animevost/icon.png",
+    "update": "gh:miru-project/repo",
+    "code": "gh:miru-project/repo/extensions/anime/animevost"
+  },
+  {
+    "name": "Kodik",
+    "id": "com.miru.kodik",
+    "version": "1.0.1",
+    "description": "Multi-source Russian Player",
+    "type": "bangumi",
+    "accuracy": "medium",
+    "ratio": 0,
+    "media": "video",
+    "languages": ["ru"],
+    "icon": "https://raw.githubusercontent.com/miru-project/repo/main/extensions/anime/kodik/icon.png",
+    "update": "gh:miru-project/repo",
+    "code": "gh:miru-project/repo/extensions/anime/kodik"
+  },
+  {
+    "name": "Jut.su",
+    "id": "com.miru.jutsu",
+    "version": "1.0.1",
+    "description": "Popular Russian Anime Site",
+    "type": "bangumi",
+    "accuracy": "medium",
+    "ratio": 0,
+    "media": "video",
+    "languages": ["ru"],
+    "icon": "https://raw.githubusercontent.com/miru-project/repo/main/extensions/anime/jutsu/icon.png",
+    "update": "gh:miru-project/repo",
+    "code": "gh:miru-project/repo/extensions/anime/jutsu"
+  },
+  {
+    "name": "Nyaa.si",
+    "id": "nyaasi",
+    "version": "1.0.0",
+    "description": "Anime torrent search provider",
+    "type": "torrent",
+    "accuracy": "medium",
+    "ratio": 0,
+    "media": "both",
+    "languages": ["US", "JP"],
+    "icon": "https://nyaa.si/static/favicon.png",
+    "update": "gh:vebb374/hayase-extensions",
+    "code": "gh:vebb374/hayase-extensions/nyaasi"
+  }
+]
